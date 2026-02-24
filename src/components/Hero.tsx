@@ -45,7 +45,7 @@ export default function Hero() {
           <blockquote className="border-l-2 border-zinc-700 pl-6 italic text-zinc-300 text-lg md:text-xl leading-relaxed mb-6 mt-8">
             모든 게 너무 쉬웠다. 그러니까 이런 것들 말이다. 하지 말아야 하는 일을 하는 거.<br/>
             그런 건 언제나 해 보면 너무 쉬웠다. 그래서 했고, 뭔가 조금 달라지길 기대했지만, 모든 건 여전히 똑같았다.
-            <footer className="text-sm text-zinc-500 mt-2 not-italic">─ 황경신, 《밤 열한 시》</footer>
+            <footer className="text-sm text-zinc-500 mt-2 not-italic">─ 김사과, 《영이》</footer>
           </blockquote>
 
           <div className="flex flex-wrap gap-2">
